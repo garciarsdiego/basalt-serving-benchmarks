@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title"><title id="title">Engine decode by input length</title><rect width="1000" height="430" rx="12" fill="#f4f7fc"/><g font-family="Arial,sans-serif" fill="#172642">
+<text x="35" y="47" font-size="28" text-anchor="start" font-weight="700">Engine decode by input length</text>
+<text x="35" y="77" font-size="15" text-anchor="start">Tokens per second</text>
+<path d="M82 348H969" stroke="#c7d2e5"/>
+<text x="74" y="353" font-size="13" text-anchor="end">0</text>
+<path d="M82 291H969" stroke="#c7d2e5"/>
+<text x="74" y="296" font-size="13" text-anchor="end">100</text>
+<path d="M82 234H969" stroke="#c7d2e5"/>
+<text x="74" y="239" font-size="13" text-anchor="end">200</text>
+<path d="M82 177H969" stroke="#c7d2e5"/>
+<text x="74" y="182" font-size="13" text-anchor="end">300</text>
+<path d="M82 120H969" stroke="#c7d2e5"/>
+<text x="74" y="125" font-size="13" text-anchor="end">400</text>
+<text x="229.83333333333334" y="376" font-size="14" text-anchor="middle">124K · MTP 8 · 256K</text>
+<rect x="137.33333333333334" y="129.177" width="90" height="218.823" rx="3" fill="#234db3"/>
+<text x="182.33333333333334" y="121.17699999999999" font-size="13" text-anchor="middle" font-weight="700">383.9</text>
+<rect x="232.33333333333337" y="139.722" width="90" height="208.278" rx="3" fill="#087c68"/>
+<text x="277.33333333333337" y="131.722" font-size="13" text-anchor="middle" font-weight="700">365.4</text>
+<text x="525.5" y="376" font-size="14" text-anchor="middle">255K · MTP 8</text>
+<rect x="433" y="122.10900000000001" width="90" height="225.891" rx="3" fill="#234db3"/>
+<text x="478" y="114.10900000000001" font-size="13" text-anchor="middle" font-weight="700">396.3</text>
+<rect x="528" y="149.184" width="90" height="198.816" rx="3" fill="#087c68"/>
+<text x="573" y="141.184" font-size="13" text-anchor="middle" font-weight="700">348.8</text>
+<text x="821.1666666666667" y="376" font-size="14" text-anchor="middle">511K · MTP 8 · YaRN</text>
+<rect x="728.6666666666667" y="148.38600000000002" width="90" height="199.61399999999998" rx="3" fill="#234db3"/>
+<text x="773.6666666666667" y="140.38600000000002" font-size="13" text-anchor="middle" font-weight="700">350.2</text>
+<rect x="823.6666666666667" y="166.284" width="90" height="181.716" rx="3" fill="#087c68"/>
+<text x="868.6666666666667" y="158.284" font-size="13" text-anchor="middle" font-weight="700">318.8</text>
+<rect x="82" y="395" width="12" height="12" rx="2" fill="#234db3"/>
+<text x="100" y="406" font-size="14" text-anchor="start">Cold prefix</text>
+<rect x="208" y="395" width="12" height="12" rx="2" fill="#087c68"/>
+<text x="226" y="406" font-size="14" text-anchor="start">Cached prefix</text>
+</g></svg>

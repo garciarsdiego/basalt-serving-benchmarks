@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title"><title id="title">Initial SSD placement by workstation RAM budget</title><rect width="1000" height="430" rx="12" fill="#f4f7fc"/><g font-family="Arial,sans-serif" fill="#172642">
+<text x="35" y="47" font-size="28" text-anchor="start" font-weight="700">Initial SSD placement by workstation RAM budget</text>
+<text x="35" y="77" font-size="15" text-anchor="start">SSD expert placement (GiB)</text>
+<path d="M82 348H969" stroke="#c7d2e5"/>
+<text x="74" y="353" font-size="13" text-anchor="end">0</text>
+<path d="M82 291H969" stroke="#c7d2e5"/>
+<text x="74" y="296" font-size="13" text-anchor="end">3</text>
+<path d="M82 234H969" stroke="#c7d2e5"/>
+<text x="74" y="239" font-size="13" text-anchor="end">6</text>
+<path d="M82 177H969" stroke="#c7d2e5"/>
+<text x="74" y="182" font-size="13" text-anchor="end">9</text>
+<path d="M82 120H969" stroke="#c7d2e5"/>
+<text x="74" y="125" font-size="13" text-anchor="end">12</text>
+<text x="131.27777777777777" y="376" font-size="12" text-anchor="middle">16</text>
+<rect x="93" y="158" width="76.55555555555556" height="190" rx="3" fill="#234db3"/>
+<text x="131.27777777777777" y="150" font-size="13" text-anchor="middle" font-weight="700">10</text>
+<text x="229.83333333333334" y="376" font-size="12" text-anchor="middle">20</text>
+<rect x="191.55555555555557" y="234" width="76.55555555555556" height="114" rx="3" fill="#234db3"/>
+<text x="229.83333333333334" y="226" font-size="13" text-anchor="middle" font-weight="700">6</text>
+<text x="328.3888888888889" y="376" font-size="12" text-anchor="middle">24</text>
+<rect x="290.11111111111114" y="310" width="76.55555555555556" height="38" rx="3" fill="#234db3"/>
+<text x="328.3888888888889" y="302" font-size="13" text-anchor="middle" font-weight="700">2</text>
+<text x="426.94444444444446" y="376" font-size="12" text-anchor="middle">26</text>
+<rect x="388.6666666666667" y="348" width="76.55555555555556" height="0" rx="3" fill="#234db3"/>
+<text x="426.94444444444446" y="340" font-size="13" text-anchor="middle" font-weight="700">0</text>
+<text x="525.5" y="376" font-size="12" text-anchor="middle">28</text>
+<rect x="487.22222222222223" y="348" width="76.55555555555556" height="0" rx="3" fill="#234db3"/>
+<text x="525.5" y="340" font-size="13" text-anchor="middle" font-weight="700">0</text>
+<text x="624.0555555555555" y="376" font-size="12" text-anchor="middle">30</text>
+<rect x="585.7777777777777" y="348" width="76.55555555555556" height="0" rx="3" fill="#234db3"/>
+<text x="624.0555555555555" y="340" font-size="13" text-anchor="middle" font-weight="700">0</text>
+<text x="722.6111111111111" y="376" font-size="12" text-anchor="middle">32</text>
+<rect x="684.3333333333333" y="348" width="76.55555555555556" height="0" rx="3" fill="#234db3"/>
+<text x="722.6111111111111" y="340" font-size="13" text-anchor="middle" font-weight="700">0</text>
+<text x="821.1666666666666" y="376" font-size="12" text-anchor="middle">34</text>
+<rect x="782.8888888888888" y="348" width="76.55555555555556" height="0" rx="3" fill="#234db3"/>
+<text x="821.1666666666666" y="340" font-size="13" text-anchor="middle" font-weight="700">0</text>
+<text x="919.7222222222223" y="376" font-size="12" text-anchor="middle">36</text>
+<rect x="881.4444444444445" y="348" width="76.55555555555556" height="0" rx="3" fill="#234db3"/>
+<text x="919.7222222222223" y="340" font-size="13" text-anchor="middle" font-weight="700">0</text>
+<rect x="82" y="395" width="12" height="12" rx="2" fill="#234db3"/>
+<text x="100" y="406" font-size="14" text-anchor="start">Initial SSD placement</text>
+</g></svg>

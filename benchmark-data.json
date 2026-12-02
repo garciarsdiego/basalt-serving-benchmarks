@@ -1,0 +1,521 @@
+{
+  "context": [
+    {
+      "run": "124K · MTP 3",
+      "window": 128000,
+      "prompt": 124119,
+      "coldCache": 0,
+      "prefill": 11380.7,
+      "coldDecode": 335.2,
+      "warmDecode": 320.4,
+      "coldLatency": 14.39,
+      "warmLatency": 4.26,
+      "vram": 54.459,
+      "kv": 1.91,
+      "warmCache": 124114
+    },
+    {
+      "run": "124K · MTP 8",
+      "window": 128000,
+      "prompt": 124119,
+      "coldCache": 0,
+      "prefill": 11390.8,
+      "coldDecode": 396.1,
+      "warmDecode": 363.8,
+      "coldLatency": 14.41,
+      "warmLatency": 4.25,
+      "vram": 54.52,
+      "kv": 1.91,
+      "warmCache": 124114
+    },
+    {
+      "run": "124K · MTP 8 · 256K",
+      "window": 262144,
+      "prompt": 124119,
+      "coldCache": 0,
+      "prefill": 11457.2,
+      "coldDecode": 383.9,
+      "warmDecode": 365.4,
+      "coldLatency": 14.4,
+      "warmLatency": 4.39,
+      "vram": 54.752,
+      "kv": 2.143,
+      "warmCache": 124114
+    },
+    {
+      "run": "255K · MTP 8",
+      "window": 262144,
+      "prompt": 255119,
+      "coldCache": 0,
+      "prefill": 10974.1,
+      "coldDecode": 396.3,
+      "warmDecode": 348.8,
+      "coldLatency": 27.51,
+      "warmLatency": 4.89,
+      "vram": 56.455,
+      "kv": 3.846,
+      "warmCache": 255114
+    },
+    {
+      "run": "511K · MTP 8 · YaRN",
+      "window": 524288,
+      "prompt": 511119,
+      "coldCache": 0,
+      "prefill": 9867.6,
+      "coldDecode": 350.2,
+      "warmDecode": 318.8,
+      "coldLatency": 56.32,
+      "warmLatency": 5.71,
+      "vram": 60.276,
+      "kv": 7.666,
+      "warmCache": 511114
+    }
+  ],
+  "mtp": [
+    {
+      "spec": "3",
+      "cold": 335.2,
+      "warm": 320.4,
+      "coldAccept": 78.2,
+      "warmAccept": 100,
+      "coldSeconds": 14.39,
+      "warmSeconds": 4.26,
+      "vram": 54.459
+    },
+    {
+      "spec": "6",
+      "cold": 399.5,
+      "warm": 362,
+      "coldAccept": 81.7,
+      "warmAccept": 98.7,
+      "coldSeconds": 14.7,
+      "warmSeconds": 4.04,
+      "vram": 54.475
+    },
+    {
+      "spec": "7",
+      "cold": 424.1,
+      "warm": 359.8,
+      "coldAccept": 83.7,
+      "warmAccept": 97.4,
+      "coldSeconds": 14.73,
+      "warmSeconds": 4.63,
+      "vram": 54.487
+    },
+    {
+      "spec": "8",
+      "cold": 396.1,
+      "warm": 363.8,
+      "coldAccept": 80.7,
+      "warmAccept": 100,
+      "coldSeconds": 14.41,
+      "warmSeconds": 4.25,
+      "vram": 54.52
+    },
+    {
+      "spec": "12",
+      "cold": 378.1,
+      "warm": 351,
+      "coldAccept": 78.8,
+      "warmAccept": 100,
+      "coldSeconds": 14.64,
+      "warmSeconds": 4.51,
+      "vram": 54.492
+    },
+    {
+      "spec": "16",
+      "cold": 378.8,
+      "warm": 351.3,
+      "coldAccept": 78.8,
+      "warmAccept": 100,
+      "coldSeconds": 14.73,
+      "warmSeconds": 4.76,
+      "vram": 54.492
+    }
+  ],
+  "concurrency": [
+    {
+      "prompt": "32K",
+      "clients": "1",
+      "aggregate": 65.8,
+      "engine": 289.7,
+      "p50": 7.78,
+      "p95": 7.78,
+      "ttft95": 5.31,
+      "vram": 57.11,
+      "queue": 0,
+      "active": null,
+      "overlap": 1,
+      "passed": 1
+    },
+    {
+      "prompt": "32K",
+      "clients": "2",
+      "aggregate": 92.44,
+      "engine": 253.4,
+      "p50": 10.53,
+      "p95": 11.02,
+      "ttft95": 8.65,
+      "vram": 60.22,
+      "queue": 1,
+      "active": null,
+      "overlap": 2,
+      "passed": 2
+    },
+    {
+      "prompt": "32K",
+      "clients": "4",
+      "aggregate": 104.19,
+      "engine": 116.75,
+      "p50": 18.46,
+      "p95": 19.49,
+      "ttft95": 16.03,
+      "vram": 61.93,
+      "queue": 3,
+      "active": null,
+      "overlap": 3,
+      "passed": 4
+    },
+    {
+      "prompt": "32K",
+      "clients": "8",
+      "aggregate": 117.82,
+      "engine": 93.5,
+      "p50": 31.66,
+      "p95": 34.49,
+      "ttft95": 30.75,
+      "vram": 62.36,
+      "queue": 7,
+      "active": null,
+      "overlap": 4,
+      "passed": 8
+    },
+    {
+      "prompt": "32K",
+      "clients": "16",
+      "aggregate": 92.43,
+      "engine": 119.85,
+      "p50": 68.47,
+      "p95": 88.56,
+      "ttft95": 72.13,
+      "vram": 62.36,
+      "queue": 15,
+      "active": null,
+      "overlap": 8,
+      "passed": 16
+    },
+    {
+      "prompt": "128K",
+      "clients": "1",
+      "aggregate": 32.32,
+      "engine": 336.9,
+      "p50": 15.84,
+      "p95": 15.84,
+      "ttft95": 14.24,
+      "vram": 61.45,
+      "queue": 0,
+      "active": 1,
+      "overlap": 1,
+      "passed": 1
+    },
+    {
+      "prompt": "128K",
+      "clients": "2",
+      "aggregate": 35.44,
+      "engine": 293.3,
+      "p50": 28.45,
+      "p95": 28.85,
+      "ttft95": 26.19,
+      "vram": 66.47,
+      "queue": 1,
+      "active": 2,
+      "overlap": 2,
+      "passed": 2
+    },
+    {
+      "prompt": "128K",
+      "clients": "4",
+      "aggregate": 37.52,
+      "engine": 118.7,
+      "p50": 48.09,
+      "p95": 54.48,
+      "ttft95": 50.76,
+      "vram": 71.81,
+      "queue": 3,
+      "active": 3,
+      "overlap": 2,
+      "passed": 4
+    },
+    {
+      "prompt": "128K",
+      "clients": "8",
+      "aggregate": 38.47,
+      "engine": 80.4,
+      "p50": 96.67,
+      "p95": 105.93,
+      "ttft95": 99.35,
+      "vram": 73.15,
+      "queue": 7,
+      "active": 5,
+      "overlap": 4,
+      "passed": 8
+    },
+    {
+      "prompt": "128K",
+      "clients": "16",
+      "aggregate": 31.76,
+      "engine": 98.55,
+      "p50": 175.01,
+      "p95": 257.9,
+      "ttft95": 233.13,
+      "vram": 73.15,
+      "queue": 15,
+      "active": 5,
+      "overlap": 7,
+      "passed": 16
+    }
+  ],
+  "agents": [
+    {
+      "prompt": "Short",
+      "agents": "1",
+      "seconds": 27.828,
+      "tokens": 8489,
+      "medianInput": 665,
+      "checks": 24,
+      "passes": 3,
+      "runs": 3
+    },
+    {
+      "prompt": "Short",
+      "agents": "2",
+      "seconds": 23.141,
+      "tokens": 8623,
+      "medianInput": 782,
+      "checks": 24,
+      "passes": 3,
+      "runs": 3
+    },
+    {
+      "prompt": "Short",
+      "agents": "4",
+      "seconds": 21.094,
+      "tokens": 8837,
+      "medianInput": 1011,
+      "checks": 24,
+      "passes": 3,
+      "runs": 3
+    },
+    {
+      "prompt": "32K",
+      "agents": "1",
+      "seconds": 30.093,
+      "tokens": 39874,
+      "medianInput": 32075,
+      "checks": 24,
+      "passes": 3,
+      "runs": 3
+    },
+    {
+      "prompt": "32K",
+      "agents": "2",
+      "seconds": 28.532,
+      "tokens": 71406,
+      "medianInput": 63597,
+      "checks": 24,
+      "passes": 3,
+      "runs": 3
+    },
+    {
+      "prompt": "32K",
+      "agents": "4",
+      "seconds": 32.687,
+      "tokens": 134512,
+      "medianInput": 126645,
+      "checks": 24,
+      "passes": 3,
+      "runs": 3
+    },
+    {
+      "prompt": "128K",
+      "agents": "1",
+      "seconds": 39.5,
+      "tokens": 135860,
+      "medianInput": 128075,
+      "checks": 24,
+      "passes": 3,
+      "runs": 3
+    },
+    {
+      "prompt": "128K",
+      "agents": "2",
+      "seconds": 46.938,
+      "tokens": 263380,
+      "medianInput": 255599,
+      "checks": 24,
+      "passes": 3,
+      "runs": 3
+    },
+    {
+      "prompt": "128K",
+      "agents": "4",
+      "seconds": 69.312,
+      "tokens": 518485,
+      "medianInput": 510648,
+      "checks": 24,
+      "passes": 3,
+      "runs": 3
+    }
+  ],
+  "terminal": [
+    {
+      "task": "Session windows",
+      "pilotPass": 0,
+      "miniPass": 0,
+      "pilotSeconds": 217.73,
+      "miniSeconds": 294.08,
+      "pilotTokens": 51011,
+      "miniTokens": 78105
+    },
+    {
+      "task": "MVCC / LSM",
+      "pilotPass": 0,
+      "miniPass": 1,
+      "pilotSeconds": 77.3,
+      "miniSeconds": 278.52,
+      "pilotTokens": 12255,
+      "miniTokens": 34335
+    },
+    {
+      "task": "WAL recovery",
+      "pilotPass": 0,
+      "miniPass": 1,
+      "pilotSeconds": 36.78,
+      "miniSeconds": 226.48,
+      "pilotTokens": 7863,
+      "miniTokens": 57783
+    },
+    {
+      "task": "VF2++",
+      "pilotPass": 0,
+      "miniPass": 0,
+      "pilotSeconds": 84.83,
+      "miniSeconds": 499.69,
+      "pilotTokens": 17293,
+      "miniTokens": 151249
+    },
+    {
+      "task": "Embedding drift",
+      "pilotPass": 0,
+      "miniPass": 1,
+      "pilotSeconds": 315.28,
+      "miniSeconds": 501.2,
+      "pilotTokens": 35843,
+      "miniTokens": 89482
+    }
+  ],
+  "local": [
+    {
+      "budget": "16",
+      "ssd": 10,
+      "cold": 40.4,
+      "warm": 42.9,
+      "ram": 9.6,
+      "reads": null
+    },
+    {
+      "budget": "20",
+      "ssd": 6,
+      "cold": 62.2,
+      "warm": 70.2,
+      "ram": 11.1,
+      "reads": null
+    },
+    {
+      "budget": "24",
+      "ssd": 2,
+      "cold": 74.9,
+      "warm": 79.5,
+      "ram": 7.9,
+      "reads": null
+    },
+    {
+      "budget": "26",
+      "ssd": 0,
+      "cold": 75.5,
+      "warm": 81.2,
+      "ram": 6.1,
+      "reads": 25318
+    },
+    {
+      "budget": "28",
+      "ssd": 0,
+      "cold": 81.9,
+      "warm": 90.4,
+      "ram": 9,
+      "reads": 18458
+    },
+    {
+      "budget": "30",
+      "ssd": 0,
+      "cold": 86.4,
+      "warm": 89.2,
+      "ram": 7.5,
+      "reads": 11281
+    },
+    {
+      "budget": "32",
+      "ssd": 0,
+      "cold": 82.6,
+      "warm": 87,
+      "ram": 7,
+      "reads": 3982
+    },
+    {
+      "budget": "34",
+      "ssd": 0,
+      "cold": 81.8,
+      "warm": 88,
+      "ram": 5.6,
+      "reads": 18
+    },
+    {
+      "budget": "36",
+      "ssd": 0,
+      "cold": 81.5,
+      "warm": 84.9,
+      "ram": 5.2,
+      "reads": 1
+    }
+  ],
+  "alternatives": [
+    {
+      "model": "Inkling Unbound · FP8",
+      "cold": 107.4,
+      "warm": 99.9,
+      "ttft": 41.4,
+      "kvVram": 24.2
+    },
+    {
+      "model": "Inkling Unbound · NVFP4",
+      "cold": 112.6,
+      "warm": 86.3,
+      "ttft": 41.4,
+      "kvVram": 23.4
+    },
+    {
+      "model": "Qwen 27B · spec 16",
+      "cold": 56,
+      "warm": 54.6,
+      "ttft": 37.1,
+      "kvVram": null
+    },
+    {
+      "model": "Qwen 27B · spec 8",
+      "cold": 50.7,
+      "warm": 49.6,
+      "ttft": 37.3,
+      "kvVram": null
+    }
+  ]
+}

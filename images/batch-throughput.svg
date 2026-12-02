@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title"><title id="title">Aggregate throughput by burst size</title><rect width="1000" height="430" rx="12" fill="#f4f7fc"/><g font-family="Arial,sans-serif" fill="#172642">
+<text x="35" y="47" font-size="28" text-anchor="start" font-weight="700">Aggregate throughput by burst size</text>
+<text x="35" y="77" font-size="15" text-anchor="start">Output tokens per wall-clock second</text>
+<path d="M82 348H969" stroke="#c7d2e5"/>
+<text x="74" y="353" font-size="13" text-anchor="end">0</text>
+<path d="M82 291H969" stroke="#c7d2e5"/>
+<text x="74" y="296" font-size="13" text-anchor="end">30</text>
+<path d="M82 234H969" stroke="#c7d2e5"/>
+<text x="74" y="239" font-size="13" text-anchor="end">60</text>
+<path d="M82 177H969" stroke="#c7d2e5"/>
+<text x="74" y="182" font-size="13" text-anchor="end">90</text>
+<path d="M82 120H969" stroke="#c7d2e5"/>
+<text x="74" y="125" font-size="13" text-anchor="end">120</text>
+<text x="170.7" y="376" font-size="14" text-anchor="middle">1</text>
+<rect x="92.5" y="222.98000000000002" width="75.7" height="125.02" rx="3" fill="#234db3"/>
+<text x="130.35" y="214.98000000000002" font-size="13" text-anchor="middle" font-weight="700">65.8</text>
+<rect x="173.2" y="286.592" width="75.7" height="61.407999999999994" rx="3" fill="#087c68"/>
+<text x="211.04999999999998" y="278.592" font-size="13" text-anchor="middle" font-weight="700">32.3</text>
+<text x="348.1" y="376" font-size="14" text-anchor="middle">2</text>
+<rect x="269.9" y="172.364" width="75.7" height="175.636" rx="3" fill="#234db3"/>
+<text x="307.75" y="164.364" font-size="13" text-anchor="middle" font-weight="700">92.4</text>
+<rect x="350.6" y="280.664" width="75.7" height="67.336" rx="3" fill="#087c68"/>
+<text x="388.45000000000005" y="272.664" font-size="13" text-anchor="middle" font-weight="700">35.4</text>
+<text x="525.5" y="376" font-size="14" text-anchor="middle">4</text>
+<rect x="447.29999999999995" y="150.03900000000002" width="75.7" height="197.96099999999998" rx="3" fill="#234db3"/>
+<text x="485.15" y="142.03900000000002" font-size="13" text-anchor="middle" font-weight="700">104.2</text>
+<rect x="528" y="276.712" width="75.7" height="71.28800000000001" rx="3" fill="#087c68"/>
+<text x="565.85" y="268.712" font-size="13" text-anchor="middle" font-weight="700">37.5</text>
+<text x="702.9" y="376" font-size="14" text-anchor="middle">8</text>
+<rect x="624.6999999999999" y="124.14200000000002" width="75.7" height="223.85799999999998" rx="3" fill="#234db3"/>
+<text x="662.55" y="116.14200000000002" font-size="13" text-anchor="middle" font-weight="700">117.8</text>
+<rect x="705.4" y="274.907" width="75.7" height="73.093" rx="3" fill="#087c68"/>
+<text x="743.25" y="266.907" font-size="13" text-anchor="middle" font-weight="700">38.5</text>
+<text x="880.3000000000001" y="376" font-size="14" text-anchor="middle">16</text>
+<rect x="802.1" y="172.38299999999998" width="75.7" height="175.61700000000002" rx="3" fill="#234db3"/>
+<text x="839.95" y="164.38299999999998" font-size="13" text-anchor="middle" font-weight="700">92.4</text>
+<rect x="882.8000000000001" y="287.656" width="75.7" height="60.344" rx="3" fill="#087c68"/>
+<text x="920.6500000000001" y="279.656" font-size="13" text-anchor="middle" font-weight="700">31.8</text>
+<rect x="82" y="395" width="12" height="12" rx="2" fill="#234db3"/>
+<text x="100" y="406" font-size="14" text-anchor="start">32K</text>
+<rect x="144" y="395" width="12" height="12" rx="2" fill="#087c68"/>
+<text x="162" y="406" font-size="14" text-anchor="start">128K</text>
+</g></svg>

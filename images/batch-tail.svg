@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title"><title id="title">Tail latency by burst size</title><rect width="1000" height="430" rx="12" fill="#f4f7fc"/><g font-family="Arial,sans-serif" fill="#172642">
+<text x="35" y="47" font-size="28" text-anchor="start" font-weight="700">Tail latency by burst size</text>
+<text x="35" y="77" font-size="15" text-anchor="start">p95 completion time (seconds)</text>
+<path d="M82 348H969" stroke="#c7d2e5"/>
+<text x="74" y="353" font-size="13" text-anchor="end">0</text>
+<path d="M82 291H969" stroke="#c7d2e5"/>
+<text x="74" y="296" font-size="13" text-anchor="end">70</text>
+<path d="M82 234H969" stroke="#c7d2e5"/>
+<text x="74" y="239" font-size="13" text-anchor="end">140</text>
+<path d="M82 177H969" stroke="#c7d2e5"/>
+<text x="74" y="182" font-size="13" text-anchor="end">210</text>
+<path d="M82 120H969" stroke="#c7d2e5"/>
+<text x="74" y="125" font-size="13" text-anchor="end">280</text>
+<text x="170.7" y="376" font-size="14" text-anchor="middle">1</text>
+<rect x="92.5" y="341.66485714285716" width="75.7" height="6.335142857142857" rx="3" fill="#234db3"/>
+<text x="130.35" y="333.66485714285716" font-size="13" text-anchor="middle" font-weight="700">7.8</text>
+<rect x="173.2" y="335.1017142857143" width="75.7" height="12.898285714285715" rx="3" fill="#087c68"/>
+<text x="211.04999999999998" y="327.1017142857143" font-size="13" text-anchor="middle" font-weight="700">15.8</text>
+<text x="348.1" y="376" font-size="14" text-anchor="middle">2</text>
+<rect x="269.9" y="339.0265714285714" width="75.7" height="8.97342857142857" rx="3" fill="#234db3"/>
+<text x="307.75" y="331.0265714285714" font-size="13" text-anchor="middle" font-weight="700">11</text>
+<rect x="350.6" y="324.5078571428571" width="75.7" height="23.492142857142856" rx="3" fill="#087c68"/>
+<text x="388.45000000000005" y="316.5078571428571" font-size="13" text-anchor="middle" font-weight="700">28.9</text>
+<text x="525.5" y="376" font-size="14" text-anchor="middle">4</text>
+<rect x="447.29999999999995" y="332.1295714285714" width="75.7" height="15.87042857142857" rx="3" fill="#234db3"/>
+<text x="485.15" y="324.1295714285714" font-size="13" text-anchor="middle" font-weight="700">19.5</text>
+<rect x="528" y="303.6377142857143" width="75.7" height="44.36228571428571" rx="3" fill="#087c68"/>
+<text x="565.85" y="295.6377142857143" font-size="13" text-anchor="middle" font-weight="700">54.5</text>
+<text x="702.9" y="376" font-size="14" text-anchor="middle">8</text>
+<rect x="624.6999999999999" y="319.9152857142857" width="75.7" height="28.084714285714284" rx="3" fill="#234db3"/>
+<text x="662.55" y="311.9152857142857" font-size="13" text-anchor="middle" font-weight="700">34.5</text>
+<rect x="705.4" y="261.74271428571427" width="75.7" height="86.25728571428571" rx="3" fill="#087c68"/>
+<text x="743.25" y="253.74271428571427" font-size="13" text-anchor="middle" font-weight="700">105.9</text>
+<text x="880.3000000000001" y="376" font-size="14" text-anchor="middle">16</text>
+<rect x="802.1" y="275.88685714285714" width="75.7" height="72.11314285714286" rx="3" fill="#234db3"/>
+<text x="839.95" y="267.88685714285714" font-size="13" text-anchor="middle" font-weight="700">88.6</text>
+<rect x="882.8000000000001" y="137.99571428571429" width="75.7" height="210.00428571428571" rx="3" fill="#087c68"/>
+<text x="920.6500000000001" y="129.99571428571429" font-size="13" text-anchor="middle" font-weight="700">257.9</text>
+<rect x="82" y="395" width="12" height="12" rx="2" fill="#234db3"/>
+<text x="100" y="406" font-size="14" text-anchor="start">32K</text>
+<rect x="144" y="395" width="12" height="12" rx="2" fill="#087c68"/>
+<text x="162" y="406" font-size="14" text-anchor="start">128K</text>
+</g></svg>

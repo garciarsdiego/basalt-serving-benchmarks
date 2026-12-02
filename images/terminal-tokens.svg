@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title"><title id="title">Terminal-Bench pilot output tokens</title><rect width="1000" height="430" rx="12" fill="#f4f7fc"/><g font-family="Arial,sans-serif" fill="#172642">
+<text x="35" y="47" font-size="28" text-anchor="start" font-weight="700">Terminal-Bench pilot output tokens</text>
+<text x="35" y="77" font-size="15" text-anchor="start">Output tokens per task</text>
+<path d="M82 348H969" stroke="#c7d2e5"/>
+<text x="74" y="353" font-size="13" text-anchor="end">0</text>
+<path d="M82 291H969" stroke="#c7d2e5"/>
+<text x="74" y="296" font-size="13" text-anchor="end">40,000</text>
+<path d="M82 234H969" stroke="#c7d2e5"/>
+<text x="74" y="239" font-size="13" text-anchor="end">80,000</text>
+<path d="M82 177H969" stroke="#c7d2e5"/>
+<text x="74" y="182" font-size="13" text-anchor="end">120,000</text>
+<path d="M82 120H969" stroke="#c7d2e5"/>
+<text x="74" y="125" font-size="13" text-anchor="end">160,000</text>
+<text x="170.7" y="376" font-size="14" text-anchor="middle">Session windows</text>
+<rect x="92.5" y="275.309325" width="75.7" height="72.690675" rx="3" fill="#234db3"/>
+<text x="130.35" y="267.309325" font-size="13" text-anchor="middle" font-weight="700">51,011</text>
+<rect x="173.2" y="236.700375" width="75.7" height="111.299625" rx="3" fill="#087c68"/>
+<text x="211.04999999999998" y="228.700375" font-size="13" text-anchor="middle" font-weight="700">78,105</text>
+<text x="348.1" y="376" font-size="14" text-anchor="middle">MVCC / LSM</text>
+<rect x="269.9" y="330.536625" width="75.7" height="17.463375" rx="3" fill="#234db3"/>
+<text x="307.75" y="322.536625" font-size="13" text-anchor="middle" font-weight="700">12,255</text>
+<rect x="350.6" y="299.072625" width="75.7" height="48.927375" rx="3" fill="#087c68"/>
+<text x="388.45000000000005" y="291.072625" font-size="13" text-anchor="middle" font-weight="700">34,335</text>
+<text x="525.5" y="376" font-size="14" text-anchor="middle">WAL recovery</text>
+<rect x="447.29999999999995" y="336.795225" width="75.7" height="11.204775" rx="3" fill="#234db3"/>
+<text x="485.15" y="328.795225" font-size="13" text-anchor="middle" font-weight="700">7,863</text>
+<rect x="528" y="265.659225" width="75.7" height="82.340775" rx="3" fill="#087c68"/>
+<text x="565.85" y="257.659225" font-size="13" text-anchor="middle" font-weight="700">57,783</text>
+<text x="702.9" y="376" font-size="14" text-anchor="middle">VF2++</text>
+<rect x="624.6999999999999" y="323.357475" width="75.7" height="24.642525" rx="3" fill="#234db3"/>
+<text x="662.55" y="315.357475" font-size="13" text-anchor="middle" font-weight="700">17,293</text>
+<rect x="705.4" y="132.47017499999998" width="75.7" height="215.52982500000002" rx="3" fill="#087c68"/>
+<text x="743.25" y="124.47017499999998" font-size="13" text-anchor="middle" font-weight="700">151,249</text>
+<text x="880.3000000000001" y="376" font-size="14" text-anchor="middle">Embedding drift</text>
+<rect x="802.1" y="296.923725" width="75.7" height="51.076274999999995" rx="3" fill="#234db3"/>
+<text x="839.95" y="288.923725" font-size="13" text-anchor="middle" font-weight="700">35,843</text>
+<rect x="882.8000000000001" y="220.48815000000002" width="75.7" height="127.51185" rx="3" fill="#087c68"/>
+<text x="920.6500000000001" y="212.48815000000002" font-size="13" text-anchor="middle" font-weight="700">89,482</text>
+<rect x="82" y="395" width="12" height="12" rx="2" fill="#234db3"/>
+<text x="100" y="406" font-size="14" text-anchor="start">Original pilot</text>
+<rect x="232" y="395" width="12" height="12" rx="2" fill="#087c68"/>
+<text x="250" y="406" font-size="14" text-anchor="start">Mini-SWE-agent</text>
+</g></svg>

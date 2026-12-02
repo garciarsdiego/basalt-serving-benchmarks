@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title"><title id="title">API wall time by input length</title><rect width="1000" height="430" rx="12" fill="#f4f7fc"/><g font-family="Arial,sans-serif" fill="#172642">
+<text x="35" y="47" font-size="28" text-anchor="start" font-weight="700">API wall time by input length</text>
+<text x="35" y="77" font-size="15" text-anchor="start">Seconds</text>
+<path d="M82 348H969" stroke="#c7d2e5"/>
+<text x="74" y="353" font-size="13" text-anchor="end">0</text>
+<path d="M82 291H969" stroke="#c7d2e5"/>
+<text x="74" y="296" font-size="13" text-anchor="end">20</text>
+<path d="M82 234H969" stroke="#c7d2e5"/>
+<text x="74" y="239" font-size="13" text-anchor="end">40</text>
+<path d="M82 177H969" stroke="#c7d2e5"/>
+<text x="74" y="182" font-size="13" text-anchor="end">60</text>
+<path d="M82 120H969" stroke="#c7d2e5"/>
+<text x="74" y="125" font-size="13" text-anchor="end">80</text>
+<text x="229.83333333333334" y="376" font-size="14" text-anchor="middle">124K · MTP 8 · 256K</text>
+<rect x="137.33333333333334" y="306.96" width="90" height="41.04" rx="3" fill="#234db3"/>
+<text x="182.33333333333334" y="298.96" font-size="13" text-anchor="middle" font-weight="700">14.4</text>
+<rect x="232.33333333333337" y="335.4885" width="90" height="12.511499999999998" rx="3" fill="#087c68"/>
+<text x="277.33333333333337" y="327.4885" font-size="13" text-anchor="middle" font-weight="700">4.4</text>
+<text x="525.5" y="376" font-size="14" text-anchor="middle">255K · MTP 8</text>
+<rect x="433" y="269.5965" width="90" height="78.40350000000001" rx="3" fill="#234db3"/>
+<text x="478" y="261.5965" font-size="13" text-anchor="middle" font-weight="700">27.5</text>
+<rect x="528" y="334.0635" width="90" height="13.9365" rx="3" fill="#087c68"/>
+<text x="573" y="326.0635" font-size="13" text-anchor="middle" font-weight="700">4.9</text>
+<text x="821.1666666666667" y="376" font-size="14" text-anchor="middle">511K · MTP 8 · YaRN</text>
+<rect x="728.6666666666667" y="187.488" width="90" height="160.512" rx="3" fill="#234db3"/>
+<text x="773.6666666666667" y="179.488" font-size="13" text-anchor="middle" font-weight="700">56.3</text>
+<rect x="823.6666666666667" y="331.7265" width="90" height="16.2735" rx="3" fill="#087c68"/>
+<text x="868.6666666666667" y="323.7265" font-size="13" text-anchor="middle" font-weight="700">5.7</text>
+<rect x="82" y="395" width="12" height="12" rx="2" fill="#234db3"/>
+<text x="100" y="406" font-size="14" text-anchor="start">Cold prefix</text>
+<rect x="208" y="395" width="12" height="12" rx="2" fill="#087c68"/>
+<text x="226" y="406" font-size="14" text-anchor="start">Cached prefix</text>
+</g></svg>

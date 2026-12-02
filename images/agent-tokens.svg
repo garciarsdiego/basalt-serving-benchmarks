@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title"><title id="title">Total tokens by agent count</title><rect width="1000" height="430" rx="12" fill="#f4f7fc"/><g font-family="Arial,sans-serif" fill="#172642">
+<text x="35" y="47" font-size="28" text-anchor="start" font-weight="700">Total tokens by agent count</text>
+<text x="35" y="77" font-size="15" text-anchor="start">Prompt and completion tokens · median</text>
+<path d="M82 348H969" stroke="#c7d2e5"/>
+<text x="74" y="353" font-size="13" text-anchor="end">0</text>
+<path d="M82 291H969" stroke="#c7d2e5"/>
+<text x="74" y="296" font-size="13" text-anchor="end">200,000</text>
+<path d="M82 234H969" stroke="#c7d2e5"/>
+<text x="74" y="239" font-size="13" text-anchor="end">400,000</text>
+<path d="M82 177H969" stroke="#c7d2e5"/>
+<text x="74" y="182" font-size="13" text-anchor="end">600,000</text>
+<path d="M82 120H969" stroke="#c7d2e5"/>
+<text x="74" y="125" font-size="13" text-anchor="end">800,000</text>
+<text x="229.83333333333334" y="376" font-size="14" text-anchor="middle">1</text>
+<rect x="92" y="345.580635" width="88.55555555555556" height="2.419365" rx="3" fill="#234db3"/>
+<text x="136.27777777777777" y="337.580635" font-size="13" text-anchor="middle" font-weight="700">8,489</text>
+<rect x="185.55555555555557" y="336.63591" width="88.55555555555556" height="11.36409" rx="3" fill="#087c68"/>
+<text x="229.83333333333334" y="328.63591" font-size="13" text-anchor="middle" font-weight="700">39,874</text>
+<rect x="279.11111111111114" y="309.2799" width="88.55555555555556" height="38.7201" rx="3" fill="#ba562c"/>
+<text x="323.3888888888889" y="301.2799" font-size="13" text-anchor="middle" font-weight="700">135,860</text>
+<text x="525.5" y="376" font-size="14" text-anchor="middle">2</text>
+<rect x="387.6666666666667" y="345.542445" width="88.55555555555556" height="2.457555" rx="3" fill="#234db3"/>
+<text x="431.94444444444446" y="337.542445" font-size="13" text-anchor="middle" font-weight="700">8,623</text>
+<rect x="481.22222222222223" y="327.64929" width="88.55555555555556" height="20.35071" rx="3" fill="#087c68"/>
+<text x="525.5" y="319.64929" font-size="13" text-anchor="middle" font-weight="700">71,406</text>
+<rect x="574.7777777777777" y="272.9367" width="88.55555555555556" height="75.0633" rx="3" fill="#ba562c"/>
+<text x="619.0555555555555" y="264.9367" font-size="13" text-anchor="middle" font-weight="700">263,380</text>
+<text x="821.1666666666667" y="376" font-size="14" text-anchor="middle">4</text>
+<rect x="683.3333333333334" y="345.481455" width="88.55555555555556" height="2.518545" rx="3" fill="#234db3"/>
+<text x="727.6111111111112" y="337.481455" font-size="13" text-anchor="middle" font-weight="700">8,837</text>
+<rect x="776.8888888888889" y="309.66408" width="88.55555555555556" height="38.33592" rx="3" fill="#087c68"/>
+<text x="821.1666666666667" y="301.66408" font-size="13" text-anchor="middle" font-weight="700">134,512</text>
+<rect x="870.4444444444445" y="200.231775" width="88.55555555555556" height="147.768225" rx="3" fill="#ba562c"/>
+<text x="914.7222222222223" y="192.231775" font-size="13" text-anchor="middle" font-weight="700">518,485</text>
+<rect x="82" y="395" width="12" height="12" rx="2" fill="#234db3"/>
+<text x="100" y="406" font-size="14" text-anchor="start">Short</text>
+<rect x="160" y="395" width="12" height="12" rx="2" fill="#087c68"/>
+<text x="178" y="406" font-size="14" text-anchor="start">32K</text>
+<rect x="222" y="395" width="12" height="12" rx="2" fill="#ba562c"/>
+<text x="240" y="406" font-size="14" text-anchor="start">128K</text>
+</g></svg>

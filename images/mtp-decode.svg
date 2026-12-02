@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title"><title id="title">MTP sweep at 124K</title><rect width="1000" height="430" rx="12" fill="#f4f7fc"/><g font-family="Arial,sans-serif" fill="#172642">
+<text x="35" y="47" font-size="28" text-anchor="start" font-weight="700">MTP sweep at 124K</text>
+<text x="35" y="77" font-size="15" text-anchor="start">Tokens per second</text>
+<path d="M82 348H969" stroke="#c7d2e5"/>
+<text x="74" y="353" font-size="13" text-anchor="end">0</text>
+<path d="M82 291H969" stroke="#c7d2e5"/>
+<text x="74" y="296" font-size="13" text-anchor="end">200</text>
+<path d="M82 234H969" stroke="#c7d2e5"/>
+<text x="74" y="239" font-size="13" text-anchor="end">400</text>
+<path d="M82 177H969" stroke="#c7d2e5"/>
+<text x="74" y="182" font-size="13" text-anchor="end">600</text>
+<path d="M82 120H969" stroke="#c7d2e5"/>
+<text x="74" y="125" font-size="13" text-anchor="end">800</text>
+<text x="155.91666666666669" y="376" font-size="14" text-anchor="middle">3</text>
+<rect x="92.5" y="252.46800000000002" width="60.91666666666667" height="95.532" rx="3" fill="#234db3"/>
+<text x="122.95833333333334" y="244.46800000000002" font-size="13" text-anchor="middle" font-weight="700">335.2</text>
+<rect x="158.41666666666669" y="256.68600000000004" width="60.91666666666667" height="91.314" rx="3" fill="#087c68"/>
+<text x="188.87500000000003" y="248.686" font-size="13" text-anchor="middle" font-weight="700">320.4</text>
+<text x="303.75" y="376" font-size="14" text-anchor="middle">6</text>
+<rect x="240.33333333333334" y="234.14249999999998" width="60.91666666666667" height="113.8575" rx="3" fill="#234db3"/>
+<text x="270.7916666666667" y="226.14249999999998" font-size="13" text-anchor="middle" font-weight="700">399.5</text>
+<rect x="306.25" y="244.82999999999998" width="60.91666666666667" height="103.17" rx="3" fill="#087c68"/>
+<text x="336.7083333333333" y="236.82999999999998" font-size="13" text-anchor="middle" font-weight="700">362</text>
+<text x="451.58333333333337" y="376" font-size="14" text-anchor="middle">7</text>
+<rect x="388.16666666666674" y="227.1315" width="60.91666666666667" height="120.86850000000001" rx="3" fill="#234db3"/>
+<text x="418.62500000000006" y="219.1315" font-size="13" text-anchor="middle" font-weight="700">424.1</text>
+<rect x="454.08333333333337" y="245.457" width="60.91666666666667" height="102.543" rx="3" fill="#087c68"/>
+<text x="484.5416666666667" y="237.457" font-size="13" text-anchor="middle" font-weight="700">359.8</text>
+<text x="599.4166666666667" y="376" font-size="14" text-anchor="middle">8</text>
+<rect x="536" y="235.11149999999998" width="60.91666666666667" height="112.88850000000001" rx="3" fill="#234db3"/>
+<text x="566.4583333333334" y="227.11149999999998" font-size="13" text-anchor="middle" font-weight="700">396.1</text>
+<rect x="601.9166666666667" y="244.317" width="60.91666666666667" height="103.68299999999999" rx="3" fill="#087c68"/>
+<text x="632.3750000000001" y="236.317" font-size="13" text-anchor="middle" font-weight="700">363.8</text>
+<text x="747.25" y="376" font-size="14" text-anchor="middle">12</text>
+<rect x="683.8333333333333" y="240.2415" width="60.91666666666667" height="107.7585" rx="3" fill="#234db3"/>
+<text x="714.2916666666666" y="232.2415" font-size="13" text-anchor="middle" font-weight="700">378.1</text>
+<rect x="749.75" y="247.965" width="60.91666666666667" height="100.035" rx="3" fill="#087c68"/>
+<text x="780.2083333333334" y="239.965" font-size="13" text-anchor="middle" font-weight="700">351</text>
+<text x="895.0833333333334" y="376" font-size="14" text-anchor="middle">16</text>
+<rect x="831.6666666666666" y="240.04199999999997" width="60.91666666666667" height="107.95800000000001" rx="3" fill="#234db3"/>
+<text x="862.125" y="232.04199999999997" font-size="13" text-anchor="middle" font-weight="700">378.8</text>
+<rect x="897.5833333333334" y="247.8795" width="60.91666666666667" height="100.12049999999999" rx="3" fill="#087c68"/>
+<text x="928.0416666666667" y="239.8795" font-size="13" text-anchor="middle" font-weight="700">351.3</text>
+<rect x="82" y="395" width="12" height="12" rx="2" fill="#234db3"/>
+<text x="100" y="406" font-size="14" text-anchor="start">Cold prefix</text>
+<rect x="208" y="395" width="12" height="12" rx="2" fill="#087c68"/>
+<text x="226" y="406" font-size="14" text-anchor="start">Cached prefix</text>
+</g></svg>
